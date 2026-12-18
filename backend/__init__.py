@@ -1,0 +1,2 @@
+"""Stockroom backend package."""
+

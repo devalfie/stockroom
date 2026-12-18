@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+frontend/dist/
+.pytest_cache/
+.env
+.env.*
+!.env.example
+stock_data.sqlite3
+stock_data.sqlite3-*
+event_report.csv
